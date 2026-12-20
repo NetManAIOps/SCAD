@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use SCAD in your research, please cite the ICSE paper below."
+title: SCAD
+type: software
+authors: &authors
+  - family-names: Xu
+    given-names: Longlong
+  - family-names: Nie
+    given-names: Xiaohui
+    email: xhnie@cnic.cn
+  - family-names: Li
+    given-names: Zeyan
+  - family-names: Xie
+    given-names: Zhe
+  - family-names: Liu
+    given-names: Yuhe
+  - family-names: Wen
+    given-names: Xidao
+  - family-names: Sun
+    given-names: Yongqian
+  - family-names: Zhang
+    given-names: Shenglin
+  - family-names: Li
+    given-names: Yanbiao
+  - family-names: Pei
+    given-names: Dan
+preferred-citation:
+  type: conference-paper
+  title: Making Failure Diagnosis Robust to Software Changes in Online Service Systems
+  authors: *authors
+  conference:
+    name: IEEE/ACM International Conference on Software Engineering (ICSE)
+  year: 2027

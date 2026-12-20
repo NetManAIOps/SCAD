@@ -1,0 +1,18 @@
+# Runtime outputs
+output/
+outputs/
+lightning_logs/
+.cache/
+
+# Local datasets are not included in the code package.
+data/*
+!data/README.md
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.envrc

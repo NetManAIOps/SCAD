@@ -1,0 +1,26 @@
+# Python 3.8. Install the appropriate PyTorch 1.11 and DGL 0.8 builds first.
+# PyTorch Lightning 1.6.4 uses legacy package metadata. Use pip < 24.1.
+diskcache==5.4.0
+einops==0.4.1
+graphviz==0.20
+lime==0.2.0.1
+loguru==0.6.0
+matplotlib==3.5.2
+networkx==2.8.4
+numba==0.55.2
+numpy==1.22.4
+pandas==1.4.3
+pygraphviz==1.9
+pyprof==0.0.7
+pytorch-lightning==1.6.4
+pytz==2022.1
+PyYAML==6.0
+regex==2022.7.9
+scikit-learn==1.1.1
+scipy==1.8.1
+torchinfo==1.7.0
+torchmetrics==0.9.2
+torchviz==0.0.2
+tqdm==4.64.0
+tsfresh==0.19.0
+typed-argument-parser==1.7.2
